@@ -54,7 +54,7 @@ export const TacticalMap3D: React.FC<Props> = ({factionAUnits, factionBUnits, cl
 
   // Advance progress: both armies march to the centre, arriving at clashFrame.
   const advance = interpolate(frame, [0, clashFrame], [0, 1], {
-    easing: Easing.out(Easing.cubic),
+    easing: Easing.inOut(Easing.cubic),
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
@@ -106,7 +106,7 @@ export const TacticalMap3D: React.FC<Props> = ({factionAUnits, factionBUnits, cl
       <ThreeCanvas
         width={GLOBAL_STYLE.width}
         height={GLOBAL_STYLE.height}
-        camera={{position: [0, 19, 17], fov: 48, near: 0.1, far: 120}}
+        camera={{position: [0, 24, 21], fov: 48, near: 0.1, far: 140}}
         gl={{antialias: false}}
         dpr={1}
       >
