@@ -47,7 +47,7 @@ export const TacticalMap3D: React.FC<Props> = ({factionAUnits, factionBUnits, cl
     const groundMat = new THREE.MeshLambertMaterial({color: '#171b1f'});
     const groundGeo = new THREE.PlaneGeometry(44, 34);
     const goldMat = new THREE.MeshBasicMaterial({color: GLOBAL_STYLE.colors.accentGold});
-    const goldGeo = new THREE.TorusGeometry(1.6, 0.07, 6, 40);
+    const goldGeo = new THREE.TorusGeometry(2.6, 0.09, 6, 48);
     const grid = new THREE.GridHelper(40, 40, 0x3a4149, 0x232930);
     return {boxGeo, matA, matB, groundMat, groundGeo, goldMat, goldGeo, grid};
   }, []);
@@ -64,8 +64,10 @@ export const TacticalMap3D: React.FC<Props> = ({factionAUnits, factionBUnits, cl
     extrapolateRight: 'clamp',
   });
 
-  const marchDistance = 7.2;
-  const clashPush = clashPulse * 0.7;
+  // Front rows start at x=∓5.85; marching 5.2 brings them to ∓0.65 at the clash
+  // (they meet at the centre instead of interpenetrating).
+  const marchDistance = 5.2;
+  const clashPush = clashPulse * 0.35;
 
   // Aerial reveal: the whole battlefield group dollies in (camera stays fixed,
   // which keeps every frame a pure function of the Remotion frame).
@@ -112,7 +114,9 @@ export const TacticalMap3D: React.FC<Props> = ({factionAUnits, factionBUnits, cl
         <ambientLight intensity={0.85} />
         <directionalLight position={[8, 18, 6]} intensity={1.15} />
 
-        <group position={[0, groupY, groupZ]} rotation={[groupRotX, 0, 0]}>
+        {/* Rotate the battlefield 90° so the armies advance along the vertical
+            (portrait) axis: A from the top, B from the bottom, clash at centre. */}
+        <group position={[0, groupY, groupZ]} rotation={[groupRotX, Math.PI / 2, 0]}>
           {/* Ground */}
           <mesh geometry={groundGeo} material={groundMat} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0]} />
           <primitive object={grid} position={[0, 0.01, 0]} />
