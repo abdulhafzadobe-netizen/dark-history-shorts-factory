@@ -64,7 +64,23 @@ TypeScript 5.9.3 · Zod 3.25.76 · sharp 0.34.5 · Node ≥ 20
 
 ## Status / measured results
 
-Filled in after the first successful GitHub Actions render (render time,
-ffprobe output, artifact link). Production features (AI imagery, voice/music,
-n8n orchestration, full FFmpeg pipeline) are intentionally **out of scope**
-for this MVP core and come in later phases.
+✅ **MVP render verified on GitHub Actions** (run
+[50609510392](https://github.com/abdulhafzadobe-netizen/dark-history-shorts-factory/actions/runs/50609510392), commit `2e8df8e`):
+
+- `npm ci` · assets · typecheck · quality gate · bundle · render · ffprobe verify — all green
+- Render step time: **22s** (22–37s across runs on the hosted runner)
+- Output artifact `mvp-history-short-10s`: `mvp-history-short-10s.mp4`, **2,924,219 bytes**
+- ffprobe: h264, **1080×1920**, **30/1 fps**, **300 frames**, **10.000s**
+- Visual check (extracted frames): tactical scene shows 150 vs 150 units
+  advancing from top/bottom and meeting at the gold clash ring at frame 120
+  (no interpenetration, no flicker); 2.5D scene shows the transparent
+  foreground silhouettes over the backdrop with a slow push-in. No GPU/WebGL
+  errors — headless Chromium software rendering handled Three.js fine.
+
+Fixes applied from the first CI attempt: the hosted runner image has no
+`ffprobe`, so the workflow now installs `ffmpeg` before verification.
+Tactical framing was iterated (portrait advance axis + clash meeting point).
+
+Production features (AI imagery, voice/music, n8n orchestration, full FFmpeg
+pipeline) are intentionally **out of scope** for this MVP core and come in
+later phases.
