@@ -1,0 +1,66 @@
+name: Render MVP (10s)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-mvp-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render-mvp:
+    name: Render MVP — tactical 3D + cinematic 2.5D (10s, 1080x1920)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies (npm ci)
+        run: npm ci
+
+      - name: Generate test assets
+        run: npm run assets:test
+
+      - name: TypeScript check
+        run: npm run typecheck
+
+      - name: Quality gate (Zod + asset checks)
+        run: npm run quality
+
+      - name: Remotion bundle (build check)
+        run: npm run build
+
+      - name: Render MVP video (300 frames @ 30fps)
+        shell: bash
+        run: |
+          START=$(date +%s)
+          npx remotion render src/index.ts DarkHistoryMVP out/mvp-history-short-10s.mp4 --concurrency=2
+          END=$(date +%s)
+          ELAPSED=$((END - START))
+          echo "RENDER_TIME_SECONDS=$ELAPSED" >> "$GITHUB_ENV"
+          echo "### Render time: ${ELAPSED}s" >> "$GITHUB_STEP_SUMMARY"
+          ls -lh out/mvp-history-short-10s.mp4
+
+      - name: Verify render (ffprobe)
+        run: npm run verify:render
+
+      - name: Upload MVP video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mvp-history-short-10s
+          path: out/mvp-history-short-10s.mp4
+          if-no-files-found: error
+          retention-days: 7

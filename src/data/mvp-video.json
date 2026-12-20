@@ -1,0 +1,29 @@
+{
+  "title": "Dark History MVP — Tactical Clash (10s render test)",
+  "totalFrames": 300,
+  "scenes": [
+    {
+      "id": "scene-01-tactical",
+      "name": "Tactical Map",
+      "type": "3d_tactical_map",
+      "durationFrames": 150,
+      "camera": "aerial_reveal",
+      "tactical": {
+        "factionAUnits": 150,
+        "factionBUnits": 150,
+        "clashFrame": 120
+      }
+    },
+    {
+      "id": "scene-02-cinematic",
+      "name": "Cinematic 2.5D",
+      "type": "2_5d_cinematic",
+      "durationFrames": 150,
+      "camera": "push_in",
+      "cinematic": {
+        "background": "assets/sample/bg_test.webp",
+        "foreground": "assets/sample/fg_test.png"
+      }
+    }
+  ]
+}
