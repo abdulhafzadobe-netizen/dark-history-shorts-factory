@@ -54,6 +54,9 @@ jobs:
           echo "### Render time: ${ELAPSED}s" >> "$GITHUB_STEP_SUMMARY"
           ls -lh out/mvp-history-short-10s.mp4
 
+      - name: Install ffmpeg (ffprobe)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
       - name: Verify render (ffprobe)
         run: npm run verify:render
 
