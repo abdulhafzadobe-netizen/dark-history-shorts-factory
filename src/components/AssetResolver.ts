@@ -43,17 +43,17 @@ export interface ManifestAsset {
   status: string;
 }
 
-const MANIFEST_URL = '/library/manifests/assets.v1.json';
+const MANIFEST_PATH = '/library/manifests/assets.v1.json';
 
 let manifestCache: ManifestAsset[] | null = null;
 let manifestPromise: Promise<ManifestAsset[]> | null = null;
 
-async function loadManifest(): Promise<ManifestAsset[]> {
+async function loadManifest(manifestUrl: string): Promise<ManifestAsset[]> {
   if (manifestCache) return manifestCache;
   if (manifestPromise) return manifestPromise;
 
   manifestPromise = (async () => {
-    const res = await fetch(MANIFEST_URL);
+    const res = await fetch(manifestUrl);
     if (!res.ok) {
       throw new Error(`Failed to fetch manifest: ${res.status} ${res.statusText}`);
     }
@@ -95,8 +95,11 @@ function matchAsset(asset: ManifestAsset, q: AssetSelectionQuery): boolean {
  * Resolve a single asset matching the query.
  * Throws a clear error if no matching asset exists (never falls back to another civilization).
  */
-export async function resolveAsset(q: AssetSelectionQuery): Promise<AssetSelectionResult> {
-  const assets = await loadManifest();
+export async function resolveAsset(
+  q: AssetSelectionQuery,
+  manifestUrl: string = MANIFEST_PATH,
+): Promise<AssetSelectionResult> {
+  const assets = await loadManifest(manifestUrl);
   const matches = assets.filter(a => matchAsset(a, q));
 
   if (matches.length === 0) {
@@ -123,8 +126,11 @@ export async function resolveAsset(q: AssetSelectionQuery): Promise<AssetSelecti
  * Resolve multiple assets (e.g. for populating a formation).
  * Returns all matches; empty array if none.
  */
-export async function resolveAssets(q: AssetSelectionQuery): Promise<{ assets: ManifestAsset[]; error?: string }> {
-  const assets = await loadManifest();
+export async function resolveAssets(
+  q: AssetSelectionQuery,
+  manifestUrl: string = MANIFEST_PATH,
+): Promise<{ assets: ManifestAsset[]; error?: string }> {
+  const assets = await loadManifest(manifestUrl);
   const matches = assets.filter(a => matchAsset(a, q));
   if (matches.length === 0) {
     return {
@@ -138,22 +144,22 @@ export async function resolveAssets(q: AssetSelectionQuery): Promise<{ assets: M
 /**
  * List all available factions in the manifest.
  */
-export async function listFactions(): Promise<string[]> {
-  const assets = await loadManifest();
+export async function listFactions(manifestUrl: string = MANIFEST_PATH): Promise<string[]> {
+  const assets = await loadManifest(manifestUrl);
   return [...new Set(assets.map(a => a.factionId).filter(Boolean))].sort();
 }
 
 /**
  * List all available eras in the manifest.
  */
-export async function listEras(): Promise<string[]> {
-  const assets = await loadManifest();
+export async function listEras(manifestUrl: string = MANIFEST_PATH): Promise<string[]> {
+  const assets = await loadManifest(manifestUrl);
   return [...new Set(assets.flatMap(a => a.era))].sort();
 }
 
 /**
  * List all assets for debugging / UI.
  */
-export async function listAssets(): Promise<ManifestAsset[]> {
-  return loadManifest();
+export async function listAssets(manifestUrl: string = MANIFEST_PATH): Promise<ManifestAsset[]> {
+  return loadManifest(manifestUrl);
 }

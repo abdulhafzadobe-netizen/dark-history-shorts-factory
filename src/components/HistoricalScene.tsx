@@ -33,7 +33,10 @@ export const HistoricalScene: React.FC<HistoricalSceneProps> = ({ query: queryPr
     (async () => {
       let resolved: { localPath: string; error?: string };
       try {
-        resolved = await resolveAsset(query);
+        // Use staticFile() so the manifest URL resolves correctly in both dev
+        // and CI (Remotion serves public/ at the root).
+        const manifestUrl = staticFile('/library/manifests/assets.v1.json');
+        resolved = await resolveAsset(query, manifestUrl);
       } catch (e) {
         if (cancelled) return;
         setError(e instanceof Error ? e.message : String(e));
