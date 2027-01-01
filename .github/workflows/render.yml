@@ -1,0 +1,53 @@
+name: Render Test
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  render-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript check
+        run: npm run typecheck
+
+      - name: Build Remotion bundle
+        run: npm run build
+
+      - name: Validate asset library
+        run: npm run validate:assets
+
+      - name: Run Remotion render test
+        run: |
+          npx remotion render ./src/index.ts ./out/render-test.mp4 --public-dir ./public
+        env:
+          REMOTION_GITHUB_ACTIONS: 'true'
+
+      - name: Verify output exists
+        run: |
+          if [ ! -f out/render-test.mp4 ]; then echo "Render output missing"; exit 1; fi
+          echo "Render output size: $(du -h out/render-test.mp4 | cut -f1)"
+
+      - name: Upload render artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-test-output
+          path: out/render-test.mp4
+          retention-days: 7

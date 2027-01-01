@@ -1,0 +1,1326 @@
+{
+  "version": "1.0",
+  "generatedAt": "2027-01-01T11:02:10.913Z",
+  "totalAssets": 39,
+  "approved": 39,
+  "needsReview": 0,
+  "rejected": 0,
+  "totalSizeBytes": 115933296,
+  "totalSizeMB": "110.56",
+  "assets": [
+    {
+      "id": "roman_legionary_static_cc0_v1",
+      "name": "Roman Legionary Soldier",
+      "path": "library/characters/static-cc0/roman/roman-legionary-soldier.glb",
+      "kind": "character",
+      "era": [
+        "roman_republic",
+        "roman_empire"
+      ],
+      "factionId": "roman",
+      "roles": [
+        "infantry",
+        "legionary"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/roman-legionary-soldier",
+      "attribution": null,
+      "polycount": 19122,
+      "fileSizeBytes": 2010732,
+      "fileHashSha256": "786fcb1cd58bd612cf444b7a159e6997b145bc7c1e4dd7f1cc070135ca1f62dd",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Roman infantry legionary for battle formations and medium/wide shots. Static model, no skeleton.",
+      "previewUrl": "library/previews/characters/roman-legionary-soldier.webp",
+      "downloadedAt": "2027-01-01T11:02:10.352Z"
+    },
+    {
+      "id": "ancient_egyptian_soldier_static_cc0_v1",
+      "name": "Ancient Egyptian Soldier",
+      "path": "library/characters/static-cc0/egyptian/ancient-egyptian-soldier.glb",
+      "kind": "character",
+      "era": [
+        "ancient_egypt"
+      ],
+      "factionId": "egyptian",
+      "roles": [
+        "infantry"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/ancient-egyptian-soldier",
+      "attribution": null,
+      "polycount": 19880,
+      "fileSizeBytes": 2508004,
+      "fileHashSha256": "90ba74ca5e3e63a0a9b42fdbe41a4973db66f9124aeb2d6a17d16911664dff07",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Ancient Egyptian infantry for guard and formation scenes. Static model.",
+      "previewUrl": "library/previews/characters/ancient-egyptian-soldier.webp",
+      "downloadedAt": "2027-01-01T11:02:10.365Z"
+    },
+    {
+      "id": "ottoman_janissary_soldier_static_cc0_v1",
+      "name": "Ottoman Janissary Soldier",
+      "path": "library/characters/static-cc0/ottoman/ottoman-janissary-soldier.glb",
+      "kind": "character",
+      "era": [
+        "ottoman_empire"
+      ],
+      "factionId": "ottoman",
+      "roles": [
+        "infantry"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/ottoman-janissary-soldier",
+      "attribution": null,
+      "polycount": 19864,
+      "fileSizeBytes": 1794564,
+      "fileHashSha256": "ea91a5693ce505622d418c31065f5a7c6879f404d4989f8e79744c9e802537b0",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Ottoman Janissary infantry for Ottoman army scenes. Static model.",
+      "previewUrl": "library/previews/characters/ottoman-janissary-soldier.webp",
+      "downloadedAt": "2027-01-01T11:02:10.374Z"
+    },
+    {
+      "id": "ancient_persian_warrior_static_cc0_v1",
+      "name": "Ancient Persian Warrior",
+      "path": "library/characters/static-cc0/persian/ancient-persian-warrior.glb",
+      "kind": "character",
+      "era": [
+        "ancient_persia"
+      ],
+      "factionId": "persian",
+      "roles": [
+        "infantry"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/ancient-persian-warrior",
+      "attribution": null,
+      "polycount": 19480,
+      "fileSizeBytes": 2434204,
+      "fileHashSha256": "885aba79ebc54a61c56e67dc05969454b821ed09b8b2f104b41c479a99ba0e1c",
+      "shotClasses": [
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Ancient Persian infantry for wide formation scenes. Static model.",
+      "previewUrl": "library/previews/characters/ancient-persian-warrior.webp",
+      "downloadedAt": "2027-01-01T11:02:10.386Z"
+    },
+    {
+      "id": "spartan_hoplite_warrior_static_cc0_v1",
+      "name": "Spartan Hoplite Warrior",
+      "path": "library/characters/static-cc0/greek/spartan-hoplite-warrior.glb",
+      "kind": "character",
+      "era": [
+        "ancient_greece"
+      ],
+      "factionId": "greek",
+      "roles": [
+        "infantry",
+        "hoplite"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/spartan-hoplite-warrior",
+      "attribution": null,
+      "polycount": 19464,
+      "fileSizeBytes": 1670284,
+      "fileHashSha256": "2c6a049e500ce128cd7f215a509881c37deb5859e73f6c8c97759f1474c2c5c4",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Spartan hoplite for phalanx and Greek battle scenes. Static model.",
+      "previewUrl": "library/previews/characters/spartan-hoplite-warrior.webp",
+      "downloadedAt": "2027-01-01T11:02:10.395Z"
+    },
+    {
+      "id": "ancient_chinese_warrior_static_cc0_v1",
+      "name": "Ancient Chinese Warrior",
+      "path": "library/characters/static-cc0/chinese/ancient-chinese-warrior.glb",
+      "kind": "character",
+      "era": [
+        "ancient_china"
+      ],
+      "factionId": "chinese",
+      "roles": [
+        "infantry"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/ancient-chinese-warrior",
+      "attribution": null,
+      "polycount": 19664,
+      "fileSizeBytes": 2249308,
+      "fileHashSha256": "df72cb2804ca113fe15091863dbd3ba5f66ca1a7ff6280a8fe1b27f38ddf2249",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Ancient Chinese warrior for Chinese historical war scenes. Static model.",
+      "previewUrl": "library/previews/characters/ancient-chinese-warrior.webp",
+      "downloadedAt": "2027-01-01T11:02:10.406Z"
+    },
+    {
+      "id": "arabian_warrior_character_static_cc0_v1",
+      "name": "Arabian Warrior Character",
+      "path": "library/characters/static-cc0/arabian/arabian-warrior-character.glb",
+      "kind": "character",
+      "era": [
+        "medieval_arabia"
+      ],
+      "factionId": "arabian",
+      "roles": [
+        "infantry",
+        "cavalry"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/arabian-warrior-character",
+      "attribution": null,
+      "polycount": 19022,
+      "fileSizeBytes": 1918432,
+      "fileHashSha256": "c96fc91c850134c7e822099261d4ed3d62fe94a15a9af1606c0724388700af6d",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Arabian warrior for desert battle scenes. Static model; cavalry use only when model fits.",
+      "previewUrl": "library/previews/characters/arabian-warrior-character.webp",
+      "downloadedAt": "2027-01-01T11:02:10.415Z"
+    },
+    {
+      "id": "medieval_turkish_warrior_static_cc0_v1",
+      "name": "Medieval Turkish Warrior",
+      "path": "library/characters/static-cc0/turkish/medieval-turkish-warrior.glb",
+      "kind": "character",
+      "era": [
+        "medieval"
+      ],
+      "factionId": "turkish",
+      "roles": [
+        "infantry"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/medieval-turkish-warrior",
+      "attribution": null,
+      "polycount": 18740,
+      "fileSizeBytes": 1609584,
+      "fileHashSha256": "ffef60198d2d72c3ce95ec7ab115d54880c981c59d08b78eeb8505e1ba980ed9",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Medieval Turkish warrior for medieval war scenes. Static model.",
+      "previewUrl": "library/previews/characters/medieval-turkish-warrior.webp",
+      "downloadedAt": "2027-01-01T11:02:10.423Z"
+    },
+    {
+      "id": "realistic_samurai_static_cc0_v1",
+      "name": "Realistic Samurai",
+      "path": "library/characters/static-cc0/japanese/realistic-samurai.glb",
+      "kind": "character",
+      "era": [
+        "feudal_japan"
+      ],
+      "factionId": "japanese",
+      "roles": [
+        "infantry",
+        "samurai"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/realistic-samurai",
+      "attribution": null,
+      "polycount": 19434,
+      "fileSizeBytes": 2601364,
+      "fileHashSha256": "1939e90d63e15975aa0ce450466956587f66ebb7ee4e7c0789392a352373a60f",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Realistic samurai for Japanese historical scenes. Static model.",
+      "previewUrl": "library/previews/characters/realistic-samurai.webp",
+      "downloadedAt": "2027-01-01T11:02:10.436Z"
+    },
+    {
+      "id": "medieval_archer_character_static_cc0_v1",
+      "name": "Medieval Archer Character",
+      "path": "library/characters/archers/medieval-archer-character.glb",
+      "kind": "archer",
+      "era": [
+        "medieval"
+      ],
+      "factionId": "medieval",
+      "roles": [
+        "archer"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/medieval-archer-character",
+      "attribution": null,
+      "polycount": 19672,
+      "fileSizeBytes": 1645620,
+      "fileHashSha256": "85015fefa73001cfc46b1407170f732b5630ba6867da5a2f359614cd076e514c",
+      "shotClasses": [
+        "medium"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Medieval archer for static and medium shots. No rig; do not animate.",
+      "previewUrl": "library/previews/characters/medieval-archer-character.webp",
+      "downloadedAt": "2027-01-01T11:02:10.445Z"
+    },
+    {
+      "id": "roman_legionary_rigged_ccby_v1",
+      "name": "Roman Legionary",
+      "path": "library/characters/rigged-ccby/roman/roman-legionary.glb",
+      "kind": "character",
+      "era": [
+        "roman_republic",
+        "roman_empire"
+      ],
+      "factionId": "roman",
+      "roles": [
+        "infantry",
+        "legionary"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Roman Legionary by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 34110,
+      "fileSizeBytes": 3489448,
+      "fileHashSha256": "1885f7f0ae081c87278675dd0badde140aa61b669c3cdea2a5dfdff681544e83",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Roman legionary with Idle, Walk, Run. Requires attribution.",
+      "previewUrl": "library/previews/characters/roman-legionary.webp",
+      "downloadedAt": "2027-01-01T11:02:10.461Z"
+    },
+    {
+      "id": "roman_centurion_rigged_ccby_v1",
+      "name": "Roman Centurion",
+      "path": "library/characters/rigged-ccby/roman/roman-centurion.glb",
+      "kind": "character",
+      "era": [
+        "roman_empire"
+      ],
+      "factionId": "roman",
+      "roles": [
+        "infantry",
+        "centurion"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Roman Centurion by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 27528,
+      "fileSizeBytes": 2469712,
+      "fileHashSha256": "d9563b902c7352e67c05a767c405eb4c0bb9bebf900dc143e584349602f7d8c3",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Roman centurion (unit commander) with Idle, Walk, Run. Requires attribution.",
+      "previewUrl": "library/previews/characters/roman-centurion.webp",
+      "downloadedAt": "2027-01-01T11:02:10.473Z"
+    },
+    {
+      "id": "roman_general_rigged_ccby_v1",
+      "name": "Roman General",
+      "path": "library/characters/rigged-ccby/roman/roman-general.glb",
+      "kind": "commander",
+      "era": [
+        "roman_empire"
+      ],
+      "factionId": "roman",
+      "roles": [
+        "commander"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Roman General by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 25552,
+      "fileSizeBytes": 2223808,
+      "fileHashSha256": "a37ed9cc48cc11b2ece4dd6def29eebcd447f8da50bdedce1533a8fab82efa07",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Roman general for command and advance scenes. Requires attribution.",
+      "previewUrl": "library/previews/characters/roman-general.webp",
+      "downloadedAt": "2027-01-01T11:02:10.485Z"
+    },
+    {
+      "id": "roman_auxiliary_archer_rigged_ccby_v1",
+      "name": "Roman Auxiliary Archer",
+      "path": "library/characters/archers/roman-auxiliary-archer.glb",
+      "kind": "archer",
+      "era": [
+        "roman_empire"
+      ],
+      "factionId": "roman",
+      "roles": [
+        "archer"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Roman Auxiliary Archer by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 22268,
+      "fileSizeBytes": 2004116,
+      "fileHashSha256": "1f74b0e68b5f7b471e6b43c3b99fca47f57d98f3777e4604407066f6a7e95ef6",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Roman auxiliary archer for army archer scenes. Requires attribution.",
+      "previewUrl": "library/previews/characters/roman-auxiliary-archer.webp",
+      "downloadedAt": "2027-01-01T11:02:10.497Z"
+    },
+    {
+      "id": "roman_gladiator_rigged_ccby_v1",
+      "name": "Roman Gladiator",
+      "path": "library/characters/rigged-ccby/roman/roman-gladiator.glb",
+      "kind": "character",
+      "era": [
+        "roman_empire"
+      ],
+      "factionId": "roman",
+      "roles": [
+        "gladiator"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Roman Gladiator by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 37386,
+      "fileSizeBytes": 4805728,
+      "fileHashSha256": "8b01d397df5a29f69f5df657929a04f42abd85b89aa8afc14091505d6e533898",
+      "shotClasses": [
+        "medium"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Roman gladiator for gladiatorial combat scenes only, not army formations. Requires attribution.",
+      "previewUrl": "library/previews/characters/roman-gladiator.webp",
+      "downloadedAt": "2027-01-01T11:02:10.518Z"
+    },
+    {
+      "id": "second_roman_gladiator_rigged_ccby_v1",
+      "name": "Second Roman Gladiator",
+      "path": "library/characters/rigged-ccby/roman/second-roman-gladiator.glb",
+      "kind": "character",
+      "era": [
+        "roman_empire"
+      ],
+      "factionId": "roman",
+      "roles": [
+        "gladiator"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Second Roman Gladiator by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 24892,
+      "fileSizeBytes": 2762324,
+      "fileHashSha256": "5383ba5b2cfcccf2b2488af9587458f61ed05c4b62b79091b723c6b3bd826f29",
+      "shotClasses": [
+        "medium"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged second Roman gladiator (trident variant) for gladiatorial combat scenes only. Requires attribution.",
+      "previewUrl": "library/previews/characters/second-roman-gladiator.webp",
+      "downloadedAt": "2027-01-01T11:02:10.532Z"
+    },
+    {
+      "id": "greek_hoplite_rigged_ccby_v1",
+      "name": "Greek Hoplite",
+      "path": "library/characters/rigged-ccby/greek/greek-hoplite.glb",
+      "kind": "character",
+      "era": [
+        "ancient_greece"
+      ],
+      "factionId": "greek",
+      "roles": [
+        "infantry",
+        "hoplite"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Greek Hoplite by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 31252,
+      "fileSizeBytes": 3379492,
+      "fileHashSha256": "f23c3f4791a44b6656eccc802194135d1ab0dd8fc707f7c5b011180723dd9000",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Greek hoplite with Idle, Walk, Run. Requires attribution.",
+      "previewUrl": "library/previews/characters/greek-hoplite.webp",
+      "downloadedAt": "2027-01-01T11:02:10.547Z"
+    },
+    {
+      "id": "spartan_hoplite_rigged_ccby_v1",
+      "name": "Spartan Hoplite",
+      "path": "library/characters/rigged-ccby/greek/spartan-hoplite.glb",
+      "kind": "character",
+      "era": [
+        "ancient_greece"
+      ],
+      "factionId": "greek",
+      "roles": [
+        "infantry",
+        "hoplite"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Spartan Hoplite by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 31776,
+      "fileSizeBytes": 3224176,
+      "fileHashSha256": "20d32959080a6fa971c54ee854628114b163892c7e1c8b9b727678d1958e5311",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Spartan hoplite for Spartan formations. Requires attribution.",
+      "previewUrl": "library/previews/characters/spartan-hoplite.webp",
+      "downloadedAt": "2027-01-01T11:02:10.563Z"
+    },
+    {
+      "id": "greek_archer_rigged_ccby_v1",
+      "name": "Greek Archer",
+      "path": "library/characters/archers/greek-archer.glb",
+      "kind": "archer",
+      "era": [
+        "ancient_greece"
+      ],
+      "factionId": "greek",
+      "roles": [
+        "archer"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Greek Archer by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 21416,
+      "fileSizeBytes": 2028596,
+      "fileHashSha256": "921c4011fdc5cce352a600ce05a4d9e12edb62eba2bbdb5c4fd6b34bf2a19920",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Greek archer. Requires attribution.",
+      "previewUrl": "library/previews/characters/greek-archer.webp",
+      "downloadedAt": "2027-01-01T11:02:10.573Z"
+    },
+    {
+      "id": "amazon_warrior_rigged_ccby_v1",
+      "name": "Amazon Warrior",
+      "path": "library/characters/rigged-ccby/greek/amazon-warrior.glb",
+      "kind": "character",
+      "era": [
+        "ancient_greece"
+      ],
+      "factionId": "greek",
+      "roles": [
+        "infantry"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Amazon Warrior by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 21368,
+      "fileSizeBytes": 1847600,
+      "fileHashSha256": "cae7edf1525bbbfda3b18c1e9dd901b5899846ad65bf7ab68348422e9cf4a99f",
+      "shotClasses": [
+        "medium"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Amazon warrior for standalone or suitable historical scenes. Not a documented faction without evidence. Requires attribution.",
+      "previewUrl": "library/previews/characters/amazon-warrior.webp",
+      "downloadedAt": "2027-01-01T11:02:10.582Z"
+    },
+    {
+      "id": "greek_general_rigged_ccby_v1",
+      "name": "Greek General",
+      "path": "library/characters/rigged-ccby/greek/greek-general.glb",
+      "kind": "commander",
+      "era": [
+        "ancient_greece"
+      ],
+      "factionId": "greek",
+      "roles": [
+        "commander"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Greek General by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 25548,
+      "fileSizeBytes": 2216660,
+      "fileHashSha256": "fa9c701200fd7567fcf749d3bd3ab78a39a489fd6a7b6f2a18b16c6a6a5a57ae",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Greek general for army command scenes. Requires attribution.",
+      "previewUrl": "library/previews/characters/greek-general.webp",
+      "downloadedAt": "2027-01-01T11:02:10.595Z"
+    },
+    {
+      "id": "thracian_peltast_rigged_ccby_v1",
+      "name": "Thracian Peltast",
+      "path": "library/characters/rigged-ccby/greek/thracian-peltast.glb",
+      "kind": "character",
+      "era": [
+        "ancient_greece"
+      ],
+      "factionId": "greek",
+      "roles": [
+        "infantry",
+        "peltast"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/roman-and-greek-warriors",
+      "attribution": "Thracian Peltast by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 22928,
+      "fileSizeBytes": 2179440,
+      "fileHashSha256": "ceb04c8bfd87738429bf11f971012cc8d2a16e5828d3c933eb8f557d8ccb983a",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Thracian peltast (light infantry/skirmisher). Requires attribution.",
+      "previewUrl": "library/previews/characters/thracian-peltast.webp",
+      "downloadedAt": "2027-01-01T11:02:10.607Z"
+    },
+    {
+      "id": "viking_warrior_rigged_ccby_v1",
+      "name": "Viking Warrior",
+      "path": "library/characters/rigged-ccby/viking/viking-warrior.glb",
+      "kind": "character",
+      "era": [
+        "viking_age"
+      ],
+      "factionId": "viking",
+      "roles": [
+        "infantry"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/vikings",
+      "attribution": "Viking Warrior by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 23804,
+      "fileSizeBytes": 2507912,
+      "fileHashSha256": "7d26f49fda329a2774da4564c5002887e6ea666fc44a42d9643cf9a7088dda95",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Viking warrior for infantry and formations. Requires attribution.",
+      "previewUrl": "library/previews/characters/viking-warrior.webp",
+      "downloadedAt": "2027-01-01T11:02:10.619Z"
+    },
+    {
+      "id": "viking_chieftain_rigged_ccby_v1",
+      "name": "Viking Chieftain",
+      "path": "library/characters/rigged-ccby/viking/viking-chieftain.glb",
+      "kind": "commander",
+      "era": [
+        "viking_age"
+      ],
+      "factionId": "viking",
+      "roles": [
+        "commander"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/vikings",
+      "attribution": "Viking Chieftain by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 23136,
+      "fileSizeBytes": 2009348,
+      "fileHashSha256": "e0ef4f11b42dbf9427392c2d45c541f67d94f962e529a4accf9f3f5b02358d13",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Viking chieftain for army leadership scenes. Requires attribution.",
+      "previewUrl": "library/previews/characters/viking-chieftain.webp",
+      "downloadedAt": "2027-01-01T11:02:10.629Z"
+    },
+    {
+      "id": "shieldmaiden_rigged_ccby_v1",
+      "name": "Shieldmaiden",
+      "path": "library/characters/rigged-ccby/viking/shieldmaiden.glb",
+      "kind": "character",
+      "era": [
+        "viking_age"
+      ],
+      "factionId": "viking",
+      "roles": [
+        "infantry"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/vikings",
+      "attribution": "Shieldmaiden by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 20452,
+      "fileSizeBytes": 1935544,
+      "fileHashSha256": "912fb719f53050c3ba823007a2aed95216898a3ebdd98653fce44584bfcee549",
+      "shotClasses": [
+        "medium"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Shieldmaiden; use as historical/representation, not as a general description of all Viking armies. Requires attribution.",
+      "previewUrl": "library/previews/characters/shieldmaiden.webp",
+      "downloadedAt": "2027-01-01T11:02:10.640Z"
+    },
+    {
+      "id": "berserker_rigged_ccby_v1",
+      "name": "Berserker",
+      "path": "library/characters/rigged-ccby/viking/berserker.glb",
+      "kind": "character",
+      "era": [
+        "viking_age"
+      ],
+      "factionId": "viking",
+      "roles": [
+        "infantry"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/vikings",
+      "attribution": "Berserker by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 19184,
+      "fileSizeBytes": 1449876,
+      "fileHashSha256": "e4bb352e8b560d857f9d14601bef5ab8b6deea2a0a87d6e154a04a268319a8d2",
+      "shotClasses": [
+        "medium"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Berserker for single-combat or attack scenes; not a general classification for all warriors. Requires attribution.",
+      "previewUrl": "library/previews/characters/berserker.webp",
+      "downloadedAt": "2027-01-01T11:02:10.648Z"
+    },
+    {
+      "id": "viking_archer_rigged_ccby_v1",
+      "name": "Viking Archer",
+      "path": "library/characters/archers/viking-archer.glb",
+      "kind": "archer",
+      "era": [
+        "viking_age"
+      ],
+      "factionId": "viking",
+      "roles": [
+        "archer"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/vikings",
+      "attribution": "Viking Archer by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 18288,
+      "fileSizeBytes": 1620720,
+      "fileHashSha256": "065de2f7c5b9488c7100e54a439175bb4fc04804bbcd34b566bd1292494bfe65",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Rigged Viking archer for support scenes when historically appropriate. Requires attribution.",
+      "previewUrl": "library/previews/characters/viking-archer.webp",
+      "downloadedAt": "2027-01-01T11:02:10.656Z"
+    },
+    {
+      "id": "roman_emperor_static_cc0_v1",
+      "name": "Roman Emperor Character",
+      "path": "library/characters/commanders/roman-emperor.glb",
+      "kind": "commander",
+      "era": [
+        "roman_empire"
+      ],
+      "factionId": "roman",
+      "roles": [
+        "commander"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/roman-emperor-character",
+      "attribution": null,
+      "polycount": 18960,
+      "fileSizeBytes": 1736748,
+      "fileHashSha256": "3cad399ed6cb37353ce016937facfd23e2f74af9e508448a7ed47301190d91aa",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Roman emperor for static/medium shots or camera movement around the figure. Not animated.",
+      "previewUrl": "library/previews/characters/roman-emperor.webp",
+      "downloadedAt": "2027-01-01T11:02:10.665Z"
+    },
+    {
+      "id": "egyptian_pharaoh_static_cc0_v1",
+      "name": "Ancient Egyptian Pharaoh",
+      "path": "library/characters/commanders/egyptian-pharaoh.glb",
+      "kind": "commander",
+      "era": [
+        "ancient_egypt"
+      ],
+      "factionId": "egyptian",
+      "roles": [
+        "commander"
+      ],
+      "rigged": false,
+      "animations": [],
+      "license": "CC0-1.0",
+      "sourceUrl": "https://mint.gg/free-3d-models/ancient-egyptian-pharaoh",
+      "attribution": null,
+      "polycount": 19780,
+      "fileSizeBytes": 1844464,
+      "fileHashSha256": "2002d9ae4ac0bc444edf7e35ddeb7edd7a95189c4fa06e4f34f9c78c08708d37",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": false,
+      "status": "approved",
+      "historicalNotes": "Ancient Egyptian pharaoh for static/medium shots or camera movement around the figure. Not animated.",
+      "previewUrl": "library/previews/characters/egyptian-pharaoh.webp",
+      "downloadedAt": "2027-01-01T11:02:10.674Z"
+    },
+    {
+      "id": "bay_horse_rigged_ccby_v1",
+      "name": "Bay Horse",
+      "path": "library/animals/horses/bay-horse.glb",
+      "kind": "horse",
+      "era": [
+        "generic_historical"
+      ],
+      "factionId": "none",
+      "roles": [
+        "mount"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Graze",
+        "Rear"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/horses",
+      "attribution": "Bay Horse by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 147719,
+      "fileSizeBytes": 4588476,
+      "fileHashSha256": "85615b21bd84c26502be1f3350a0e5026d114851a7b16065bb37be489651b54f",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "General riding horse for cavalry and formation scenes. Six animations: Idle, Walk, Trot, Gallop, Graze, Rear.",
+      "previewUrl": "library/previews/horses/bay-horse.webp",
+      "downloadedAt": "2027-01-01T11:02:10.695Z"
+    },
+    {
+      "id": "arabian_horse_rigged_ccby_v1",
+      "name": "Arabian Horse",
+      "path": "library/animals/horses/arabian-horse.glb",
+      "kind": "horse",
+      "era": [
+        "generic_historical"
+      ],
+      "factionId": "none",
+      "roles": [
+        "mount"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Graze",
+        "Rear"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/horses",
+      "attribution": "Arabian Horse by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 146692,
+      "fileSizeBytes": 4562408,
+      "fileHashSha256": "ce6d318656b3fb1a3137c17541935e245dab19fa5969015aa7f3913d084de1eb",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Desert/Arabian riding horse, use only when era-compatible. Six animations.",
+      "previewUrl": "library/previews/horses/arabian-horse.webp",
+      "downloadedAt": "2027-01-01T11:02:10.717Z"
+    },
+    {
+      "id": "draft_horse_rigged_ccby_v1",
+      "name": "Draft Horse",
+      "path": "library/animals/horses/draft-horse.glb",
+      "kind": "horse",
+      "era": [
+        "generic_historical"
+      ],
+      "factionId": "none",
+      "roles": [
+        "mount",
+        "draft"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Graze",
+        "Rear"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/horses",
+      "attribution": "Draft Horse by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 187781,
+      "fileSizeBytes": 5848344,
+      "fileHashSha256": "9531ccb275e03cd9d29d1d731743fb103750684438b89f6462a2598d24835c7d",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Heavy draft horse for transport and wagon scenes. Six animations.",
+      "previewUrl": "library/previews/horses/draft-horse.webp",
+      "downloadedAt": "2027-01-01T11:02:10.744Z"
+    },
+    {
+      "id": "friesian_horse_rigged_ccby_v1",
+      "name": "Friesian Horse",
+      "path": "library/animals/horses/friesian-horse.glb",
+      "kind": "horse",
+      "era": [
+        "generic_historical"
+      ],
+      "factionId": "none",
+      "roles": [
+        "mount"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Graze",
+        "Rear"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/horses",
+      "attribution": "Friesian Horse by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 184248,
+      "fileSizeBytes": 5755268,
+      "fileHashSha256": "06e59ffa06c1f1d8a7d27428832877a8e7e5f75ff3ec8c4c5def95401dcc08e2",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Black horse for European-context scenes. Six animations.",
+      "previewUrl": "library/previews/horses/friesian-horse.webp",
+      "downloadedAt": "2027-01-01T11:02:10.770Z"
+    },
+    {
+      "id": "war_horse_rigged_ccby_v1",
+      "name": "War Horse",
+      "path": "library/animals/horses/war-horse.glb",
+      "kind": "horse",
+      "era": [
+        "generic_historical"
+      ],
+      "factionId": "none",
+      "roles": [
+        "mount",
+        "war"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Graze",
+        "Rear"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/horses",
+      "attribution": "War Horse by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 153717,
+      "fileSizeBytes": 4639808,
+      "fileHashSha256": "9a7081718a683712e8533c70040536f383c774ff8431de13d94dba6a7fddb732",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "War horse for armored cavalry scenes if tack is era-appropriate. Six animations.",
+      "previewUrl": "library/previews/horses/war-horse.webp",
+      "downloadedAt": "2027-01-01T11:02:10.792Z"
+    },
+    {
+      "id": "paint_horse_rigged_ccby_v1",
+      "name": "Paint Horse",
+      "path": "library/animals/horses/paint-horse.glb",
+      "kind": "horse",
+      "era": [
+        "generic_historical"
+      ],
+      "factionId": "none",
+      "roles": [
+        "mount"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Graze",
+        "Rear"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/horses",
+      "attribution": "Paint Horse by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 146591,
+      "fileSizeBytes": 4555488,
+      "fileHashSha256": "7362b76e1a275867f0451ef5ba55ff75980ce1f4c479a7a7ca4c60e9e24b70ae",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Color variation for riding scenes; not tied to a specific historical culture without verification. Six animations.",
+      "previewUrl": "library/previews/horses/paint-horse.webp",
+      "downloadedAt": "2027-01-01T11:02:10.812Z"
+    },
+    {
+      "id": "appaloosa_rigged_ccby_v1",
+      "name": "Appaloosa",
+      "path": "library/animals/horses/appaloosa.glb",
+      "kind": "horse",
+      "era": [
+        "generic_historical"
+      ],
+      "factionId": "none",
+      "roles": [
+        "mount"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Graze",
+        "Rear"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/horses",
+      "attribution": "Appaloosa by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 147830,
+      "fileSizeBytes": 4514312,
+      "fileHashSha256": "9c0de46d77f2ed29075e4838c35ac625b5ce3e9933d99e63cf49d48d7d35903f",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Riding horse variety; verify historical environment fit. Six animations.",
+      "previewUrl": "library/previews/horses/appaloosa.webp",
+      "downloadedAt": "2027-01-01T11:02:10.833Z"
+    },
+    {
+      "id": "palomino_rigged_ccby_v1",
+      "name": "Palomino",
+      "path": "library/animals/horses/palomino.glb",
+      "kind": "horse",
+      "era": [
+        "generic_historical"
+      ],
+      "factionId": "none",
+      "roles": [
+        "mount"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Graze",
+        "Rear"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/horses",
+      "attribution": "Palomino by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 148742,
+      "fileSizeBytes": 4615452,
+      "fileHashSha256": "e4b2f583538c7b4ce2a10b28d26ced6c65c391b399ae4232c4bd961155e5a721",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Golden horse for visual variety with context consideration. Six animations.",
+      "previewUrl": "library/previews/horses/palomino.webp",
+      "downloadedAt": "2027-01-01T11:02:10.856Z"
+    },
+    {
+      "id": "western_horse_with_saddle_rigged_ccby_v1",
+      "name": "Western Horse with Saddle",
+      "path": "library/animals/horses/western-horse-with-saddle.glb",
+      "kind": "horse",
+      "era": [
+        "generic_historical"
+      ],
+      "factionId": "none",
+      "roles": [
+        "mount"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Graze",
+        "Rear"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/horses",
+      "attribution": "Western Horse with Saddle by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 178381,
+      "fileSizeBytes": 5471572,
+      "fileHashSha256": "7109b0106f35074b798fefb8b0f36fc53daff11d9b38cdbae6e739b1e77a1fe9",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Use only in historical scenes after verifying tack; exclude modern or inappropriate gear. Six animations.",
+      "previewUrl": "library/previews/horses/western-horse-with-saddle.webp",
+      "downloadedAt": "2027-01-01T11:02:10.888Z"
+    },
+    {
+      "id": "race_horse_rigged_ccby_v1",
+      "name": "Race Horse",
+      "path": "library/animals/horses/race-horse.glb",
+      "kind": "horse",
+      "era": [
+        "generic_historical"
+      ],
+      "factionId": "none",
+      "roles": [
+        "mount"
+      ],
+      "rigged": true,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Graze",
+        "Rear"
+      ],
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://vinish.dev/free-3d-models/horses",
+      "attribution": "Race Horse by Vinish Kapoor (CC BY 4.0)",
+      "polycount": 166499,
+      "fileSizeBytes": 5204360,
+      "fileHashSha256": "51346672a1207b82909dfe6d1c14fe4ef6d917313c5d450cc9d463bb3fc60310",
+      "shotClasses": [
+        "medium",
+        "wide"
+      ],
+      "suitableForMotion": true,
+      "status": "approved",
+      "historicalNotes": "Fast horse for racing scenes, not automatically a war horse. Six animations.",
+      "previewUrl": "library/previews/horses/race-horse.webp",
+      "downloadedAt": "2027-01-01T11:02:10.913Z"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+node_modules/
+build/
+out/
+*.env
+.env.local
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Remotion
+remotion-*.log
